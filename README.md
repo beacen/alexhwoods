@@ -4,7 +4,7 @@
     <br/>
     💧
     <br />
-    react-hydration-on-demand
+    alexhwoods
     <br />
     <br />
     <br />
@@ -12,25 +12,25 @@
   <sup>
     <br />
     <br />
-    <a href="https://www.npmjs.com/package/react-hydration-on-demand">
-       <img src="https://img.shields.io/npm/dm/react-hydration-on-demand" alt="npm package" />
+    <a href="https://www.npmjs.com/package/alexhwoods">
+       <img src="https://img.shields.io/npm/dm/alexhwoods" alt="npm package" />
     </a>
-    <a href="https://www.npmjs.com/package/react-hydration-on-demand">
-       <img src="https://img.shields.io/github/actions/workflow/status/valcol/react-hydration-on-demand/main.yml" alt="npm package" />
+    <a href="https://www.npmjs.com/package/alexhwoods">
+       <img src="https://img.shields.io/github/actions/workflow/status/valcol/alexhwoods/main.yml" alt="npm package" />
     </a>
-    <a href="https://www.npmjs.com/package/react-hydration-on-demand">
-       <img src="https://img.shields.io/bundlephobia/minzip/react-hydration-on-demand" alt="dep size" />
+    <a href="https://www.npmjs.com/package/alexhwoods">
+       <img src="https://img.shields.io/bundlephobia/minzip/alexhwoods" alt="dep size" />
     </a>
-    <a href="https://www.npmjs.com/package/react-hydration-on-demand">
-      <img src="https://img.shields.io/npm/v/react-hydration-on-demand" alt="version" />
+    <a href="https://www.npmjs.com/package/alexhwoods">
+      <img src="https://img.shields.io/npm/v/alexhwoods" alt="version" />
     </a>
     <br />
   </sup>
    <h3>Hydrate your React components only when needed.<h3>
   <br />
   <br />
-  <pre>npm i <a href="https://www.npmjs.com/package/react-hydration-on-demand">react-hydration-on-demand</a></pre>
-  <pre>yarn add <a href="https://www.npmjs.com/package/react-hydration-on-demand">react-hydration-on-demand</a></pre>
+  <pre>npm i <a href="https://www.npmjs.com/package/alexhwoods">alexhwoods</a></pre>
+  <pre>yarn add <a href="https://www.npmjs.com/package/alexhwoods">alexhwoods</a></pre>
   <br /> 
   <br />
 </div>
@@ -40,10 +40,10 @@ It can be used with code-splitting libraries to load component code at runtime j
 
 ![](reactrender.png?raw=true)
 
-## How to use
+# alexhwoods
 
 ```js
-import withHydrationOnDemand from "react-hydration-on-demand";
+import withHydrationOnDemand from "alexhwoods";
 import Card from "../Card";
 
 //Hydrate when the component enters the viewport
@@ -107,7 +107,7 @@ An array of events who will trigger the hydration.
 Can contains event names directly or as an array of `['event name', options]`.
 
 ```js
-import withHydrationOnDemand from "react-hydration-on-demand";
+import withHydrationOnDemand from "alexhwoods";
 import Card from "../Card";
 
 const CardWithHydrationOnDemand = withHydrationOnDemand({
@@ -131,7 +131,7 @@ Promise to resolve before hydration.
 > Can be usefull if you need to preload chunks before hydration for example.
 
 ```js
-import withHydrationOnDemand from "react-hydration-on-demand";
+import withHydrationOnDemand from "alexhwoods";
 import loadable from "@loadable/component";
 
 const LoadableCard = loadable(() => import("../Card"));
@@ -167,7 +167,7 @@ Props that are applied to the div which wraps the provided component.
 Specifies the HTML element or React component to use as the wrapper. This allows for semantically correct and accessible markup. For example, use `'div'` for generic containers or `'a'` for links.
 
 ```js
-import withHydrationOnDemand from "react-hydration-on-demand";
+import withHydrationOnDemand from "alexhwoods";
 import Card from "../Card";
 
 const CardWithHydrationOnDemand = withHydrationOnDemand({ on: ["delay"] })(Card);
